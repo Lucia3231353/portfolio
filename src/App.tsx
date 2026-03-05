@@ -12,6 +12,11 @@ export default function App() {
 
       <div id="top">
         <Hero />
+        <h1>Hi, I'm Lucia</h1>
+        <p>
+          Fronted Developer focused on building clean, responsive web
+          applications with React and TypeScript.
+        </p>
       </div>
 
       <div id="about">
